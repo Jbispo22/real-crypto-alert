@@ -1090,16 +1090,6 @@
     "url": "https://meli.la/1a6FkQB"
   },
   {
-    "label": "OFERTA ML",
-    "title": "Moto G86 5g - 256gb 24gbB",
-    "body": "4.9★ • 10mil vendidos",
-    "price": "R$ 1.799,00",
-    "oldPrice": "R$ 2.999,00",
-    "discount": "40% OFF",
-    "badge": "40% OFF",
-    "url": "https://meli.la/1j9i9FK"
-  },
-  {
     "label": "PATINETE",
     "title": "Patinete Infantil Musical 3 Rodas Kiddy Replay Kids 21611 com LED",
     "body": "4.8★ • 10mil vendidos",
@@ -1768,16 +1758,6 @@
     "discount": "0% OFF",
     "badge": "0% OFF",
     "url": "https://meli.la/12wxVCN"
-  },
-  {
-    "label": "CONSOLE",
-    "title": "Console Microsoft Xbox Series S 512GB Standard Branco",
-    "body": "4.9★ • 50mil vendidos",
-    "price": "R$ 2.499,00",
-    "oldPrice": "R$ 2.658,38",
-    "discount": "6% OFF",
-    "badge": "6% OFF",
-    "url": "https://lista.mercadolivre.com.br/xbox-series-s-512gb"
   },
   {
     "label": "OFERTA ML",
@@ -3258,5 +3238,25 @@
     "discount": "30% OFF",
     "badge": "30% OFF",
     "url": "https://meli.la/1TXiuS9"
+  },
+  {
+    "label": "CELULAR",
+    "title": "Smartphone Samsung Galaxy A36 5G 128GB 6GB RAM Tela Super AMOLED 6.7\" 120Hz Câmera 50MP",
+    "body": "4.9★ • 10mil vendidos",
+    "price": "R$ 1.439,00",
+    "oldPrice": "R$ 2.699,00",
+    "discount": "47% OFF",
+    "badge": "47% OFF",
+    "url": "https://lista.mercadolivre.com.br/samsung-galaxy-a36-5g-128gb-6gb-ram"
+  },
+  {
+    "label": "CAFETEIRA",
+    "title": "Cafeteira Espresso Nespresso Essenza Mini C30 Preta 127V 19 Bar",
+    "body": "4.9★ • 10mil vendidos",
+    "price": "R$ 479,00",
+    "oldPrice": "R$ 599,00",
+    "discount": "20% OFF",
+    "badge": "20% OFF",
+    "url": "https://lista.mercadolivre.com.br/cafeteira-nespresso-essenza-mini-preta-127v"
   }
 ]
